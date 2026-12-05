@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 100" role="img" aria-label="DCD"><title>DCD</title>
+<g fill="none" stroke="#81cbb2" stroke-width="10" stroke-linejoin="miter" stroke-linecap="butt">
+<path id="d" d="M12 12H30Q50 12 50 50Q50 88 30 88H12Z"/>
+<path d="M130 12H108Q90 12 90 50Q90 88 108 88H130M130 12V30M130 88V70"/>
+<path d="M12 12H30Q50 12 50 50Q50 88 30 88H12Z" transform="translate(151 0)"/></g>
+<g stroke="#e9e5db" stroke-width="2.5"><path d="M70 4V96M150 4V96"/></g></svg>
